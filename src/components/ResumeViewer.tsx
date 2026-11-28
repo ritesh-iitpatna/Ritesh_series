@@ -183,11 +183,37 @@ export function ResumeSheet() {
           </ul>
 
           <H>Certifications</H>
-          <p className="text-xs leading-relaxed text-mist">
-            {Array.from(new Set(certifications.map((c) => c.issuer)))
-              .map((iss) => `${iss}: ${certifications.filter((c) => c.issuer === iss).map((c) => c.name).join(', ')}`)
-              .join(' · ')}
-          </p>
+          <div className="space-y-3">
+            <div>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-2">
+                <p className="text-sm font-semibold text-bone">
+                  Java Programming for Beginners Path — <span className="text-mist">CodeSignal</span>
+                </p>
+                <p className="text-xs text-smoke">Jun 2026</p>
+              </div>
+              <div className="mt-1 flex items-center gap-3 text-xs">
+                <a
+                  href="https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-medium text-crimson-2 hover:underline"
+                >
+                  Verify Online ↗
+                </a>
+                <a
+                  href="/assets/CodeSignal_Java_Certificate.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-mist hover:text-bone hover:underline"
+                >
+                  View PDF ↗
+                </a>
+              </div>
+              <p className="mt-1.5 text-xs leading-relaxed text-mist">
+                • Completed five courses: Getting Started with Java, Simple Data Structures, String Manipulation, Iterations and Loops, and Mastering Debugging with Java.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </article>

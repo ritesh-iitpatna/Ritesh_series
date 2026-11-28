@@ -90,7 +90,10 @@ export default function Achievements() {
                   <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-crimson-2">{c.issuer}</span>
                   <span className="text-sm text-smoke transition group-hover:text-bone">↗</span>
                 </div>
-                <p className="mt-6 text-sm font-medium leading-snug text-bone">{c.name}</p>
+                <div>
+                  <p className="mt-6 text-sm font-medium leading-snug text-bone">{c.name}</p>
+                  {c.date && <p className="mt-1.5 text-[11px] font-medium text-smoke">{c.date}</p>}
+                </div>
               </motion.a>
             ))}
           </div>

@@ -1,5 +1,5 @@
 /**
- * Central portfolio data — generated from Ritesh's resume (11cv-ritesh.pdf).
+ * Central portfolio data — generated from Ritesh's resume (11cv_ritesh.pdf).
  * Every fact on the site comes from this file. Update it here and the whole site follows.
  */
 
@@ -215,29 +215,72 @@ export const achievements: Achievement[] = [
     laurel: 'CGPA > 8.0',
   },
   {
-    id: 'core-competency',
-    title: 'Core Java & Logic Building',
-    org: 'Software Development',
-    detail: 'Strong foundation in Core Java, OOP, Exception Handling, Collections Framework, JDBC, and relational database operations.',
-    laurel: 'Core Java',
+    id: 'codesignal-java',
+    title: 'Java Programming Path',
+    org: 'CodeSignal Certified',
+    detail: 'Completed the Java Programming for Beginners path covering Computer Science Fundamentals, Data Structures, Algorithms, and Debugging.',
+    laurel: 'CodeSignal',
+    link: 'https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8',
   },
 ];
 
-export type Certification = { issuer: string; name: string; link: string };
+export type Certification = {
+  issuer: string;
+  name: string;
+  link: string;
+  date?: string;
+  details?: string[];
+  pdf?: string;
+};
 
 export const certifications: Certification[] = [
-  { issuer: 'IIT Patna', name: 'Master of Computer Applications (MCA)', link: 'https://github.com/ritesh-iitpatna' },
-  { issuer: 'University of Delhi', name: 'B.Sc. in Physical Science with Electronics', link: 'https://github.com/ritesh-iitpatna' },
-  { issuer: 'Academic Honors', name: 'Gold Medal & Student of the Year Award', link: 'https://github.com/ritesh-iitpatna' },
-  { issuer: 'Competitions', name: 'Mental Mathematics Quiz – 2nd Position', link: 'https://github.com/ritesh-iitpatna' },
+  {
+    issuer: 'CodeSignal',
+    name: 'Java Programming for Beginners Path',
+    link: 'https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8',
+    date: 'Jun 2026',
+    pdf: '/assets/CodeSignal_Java_Certificate.pdf',
+    details: [
+      'Getting Started with Java',
+      'Simple Data Structures',
+      'String Manipulation',
+      'Iterations and Loops',
+      'Mastering Debugging with Java',
+    ],
+  },
+  {
+    issuer: 'CodeSignal',
+    name: 'Computer Science Fundamentals',
+    link: 'https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8',
+    date: 'Jun 2026',
+  },
+  {
+    issuer: 'CodeSignal',
+    name: 'General Programming & Algorithms',
+    link: 'https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8',
+    date: 'Jun 2026',
+  },
+  {
+    issuer: 'CodeSignal Coursework',
+    name: 'Getting Started with Java',
+    link: 'https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8',
+  },
+  {
+    issuer: 'CodeSignal Coursework',
+    name: 'Simple Data Structures & String Manipulation',
+    link: 'https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8',
+  },
+  {
+    issuer: 'CodeSignal Coursework',
+    name: 'Iterations, Loops & Mastering Debugging',
+    link: 'https://codesignal.com/learn/certificates/cmqhwqtjx00c7kz049qrnjtq6/course-paths/8',
+  },
   { issuer: 'Java Technologies', name: 'Core Java & Java Collections Framework', link: 'https://github.com/ritesh-iitpatna' },
   { issuer: 'Java Desktop', name: 'Desktop Applications (Swing, AWT & JDBC)', link: 'https://github.com/ritesh-iitpatna' },
   { issuer: 'Database Systems', name: 'Relational Database Management with MySQL', link: 'https://github.com/ritesh-iitpatna' },
   { issuer: 'Web Technologies', name: 'Frontend Engineering with React & Next.js', link: 'https://github.com/ritesh-iitpatna' },
   { issuer: 'Languages & Tools', name: 'TypeScript & Modern Tailwind CSS', link: 'https://github.com/ritesh-iitpatna' },
   { issuer: 'Version Control', name: 'Git & GitHub Collaboration Workflows', link: 'https://github.com/ritesh-iitpatna' },
-  { issuer: 'University of Delhi', name: 'Electronics & Microprocessor Systems', link: 'https://github.com/ritesh-iitpatna' },
-  { issuer: 'Continuous Learning', name: 'Modern Backend & Kotlin Development', link: 'https://github.com/ritesh-iitpatna' },
 ];
 
 export type Skill = { name: string; mono: string; note?: string };
